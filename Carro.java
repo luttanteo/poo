@@ -14,11 +14,12 @@ public class Carro {
     }
 
     public void acelerar() {
+        System.out.println("O carro " + this.marca + " - " + this.modelo + " está:");
         if (this.qtdCombustivel > 0){
             System.out.println("Acelerando...");
             qtdCombustivel--;
         } else {
-            System.out.println("Tanque vazio: " + this.qtdCombustivel);
+            System.out.println("Com tanque vazio: " + this.qtdCombustivel);
         }
     }
 
